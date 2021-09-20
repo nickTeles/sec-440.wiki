@@ -11,3 +11,5 @@ installed keepalived on each ha box
 Configured that the same way high availibility would be configured on VyOS
 
 Changed the IP Address to be port forwarded to 10.0.6.4 which is the VIP of the ha boxes
+
+[Video](https://drive.google.com/file/d/1UMVLxV61Oxlt29fpDTpt3cDGJUgpR_wW/view?usp=sharing)
