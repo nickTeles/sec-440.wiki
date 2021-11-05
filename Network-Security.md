@@ -43,3 +43,7 @@ I then used the other windows machine to try to get into it with no luck (it was
 I then installed Cryptomator on the other machine and after dragging the folder to the desktop, opened the vault file and unlocked it
 
 It showed the test file so everything had transfered to the network share from the first Windows VM
+
+## Video
+
+[Test Video](https://drive.google.com/file/d/1OIQwra-u74ROLvYVxpIgySdTg43JfYnh/view?usp=sharing)
