@@ -40,6 +40,8 @@ Once the test file was in, I locked the vault and transfered it to the file shar
 
 I then used the other windows machine to try to get into it with no luck (it was secure enough for windows alone to not let a user into it)
 
+I tried opening it in Notepad to see if it would even give a list of the files in it and it did not.
+
 I then installed Cryptomator on the other machine and after dragging the folder to the desktop, opened the vault file and unlocked it
 
 It showed the test file so everything had transfered to the network share from the first Windows VM
