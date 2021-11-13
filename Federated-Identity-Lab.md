@@ -1,0 +1,3 @@
+# Issues
+
+One of the biggest issues I had with this lab is that I have not used json files much.  I have moved them around in things like ELK stacks but have not really written them much myself.  The issue I ran into was that I forgot the comma at the end of a few of the lines and when I went to run the app.py file, it failed and I spent a decent amount of time trying to figure out what was going on.
