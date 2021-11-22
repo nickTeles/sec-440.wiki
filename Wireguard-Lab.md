@@ -20,3 +20,5 @@ PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
 ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
 ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
+
+I could not figure out how to get wireguard to curl rocky1.  I asked Devin and even after that it did not work.
