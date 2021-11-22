@@ -15,3 +15,8 @@ Ran `ip link add dev wg0 type wireguard` to create a new interface
 Created the config file on each box
 
 Then ran `wg-quick up /etc/wireguard/wg0.conf` to run wireguard
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j
+ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j
+ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
